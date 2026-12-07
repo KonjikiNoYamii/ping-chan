@@ -5,7 +5,7 @@ export function errorHandler(err: unknown, _req: Request, res: Response, _next: 
     err instanceof SyntaxError && 'status' in err && (err as { status?:number }).status === 400 && 'body' in err
   ) {
     res.status(400).json({
-      succes: false,
+      success: false,
       error: {
         code: 'INVALID_JSON',
         message: 'Body request bukan JSON yang valid',
@@ -17,7 +17,7 @@ export function errorHandler(err: unknown, _req: Request, res: Response, _next: 
 
   console.error(err);
   res.status(500).json({
-    succes: false,
+    success: false,
     error: {
       code: 'INTERNAL_ERROR',
       message: 'Terjadi kesalahan internal pada server',

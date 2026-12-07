@@ -5,7 +5,7 @@ export type ErrorReason =
   | 'DNS_NOT_FOUND'
   | 'TIMEOUT'
   | 'TLS_ERROR'
-  | 'TO_MANY_REDIRECTS'
+  | 'TOO_MANY_REDIRECTS'
   | 'NETWORK_ERROR'
 
 export interface CheckResult {
